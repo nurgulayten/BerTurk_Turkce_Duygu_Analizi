@@ -2,7 +2,7 @@
 
 Türkçe cümleleri **Negatif**, **Nötr** ve **Pozitif** olarak sınıflandıran bir modelin uçtan uca eğitildiği, adım adım açıklamalı bir Jupyter/Colab defteri. Türkçe için önceden eğitilmiş **BERTurk** (`dbmdz/bert-base-turkish-cased`) modeli, Hugging Face `transformers` ile duygu sınıflandırması için ince ayar (fine-tuning) yapılarak kullanılıyor.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nurgulayten/BerTurk_Turkce_Duygu_Analizi/blob/main/BERTurk_Turkce_Duygu_Analizi_Demo.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/nurgulayten/BerTurk_Turkce_Duygu_Analizi_Demo/blob/main/BERTurk_Turkce_Duygu_Analizi_Demo.ipynb)
 
 ---
 
@@ -93,7 +93,7 @@ Model ve veri seti Hugging Face'ten otomatik indirilir; ek bir dosya gerekmez.
 CUDA destekli bir GPU önerilir; CPU ile eğitim çok yavaş olur.
 
 ```bash
-git clone https://github.com/nurgulayten/BerTurk_Turkce_Duygu_Analizi.git
+git clone https://github.com/nurgulayten/BerTurk_Turkce_Duygu_Analizi_Demo.git
 cd REPO_ADI
 pip install torch transformers datasets accelerate scikit-learn pandas matplotlib jupyter
 jupyter notebook BERTurk_Turkce_Duygu_Analizi_Demo.ipynb
